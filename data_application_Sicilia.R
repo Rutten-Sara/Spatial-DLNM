@@ -187,7 +187,7 @@ pdf("death_rate.pdf")
 tm_shape(map_rate) +
   tm_polygons("rate", 
               title = "Death rate", 
-              palette = "BuRd", 
+              palette = "YlOrRd", 
               legend.reverse = T,
               style = "cont", 
               legend.show = TRUE)
@@ -393,7 +393,7 @@ pdf("af_Sicily.pdf", height = 5, width = 8)
 tm_shape(map_af) +
   tm_polygons("af", 
               title = "af", 
-              palette = "BuRd", 
+              palette = "YlOrRd", 
               legend.reverse = T,
               style = "cont", 
               legend.show = TRUE) 
@@ -552,7 +552,7 @@ map_temp$min = temp_by_area$min
 tm_shape(map_temp) +
   tm_polygons("mean", 
               title = "Average temperature", 
-              palette = "BuRd", 
+              palette = "YlOrRd", 
               legend.reverse = T,
               style = "cont", 
               legend.show = TRUE)
@@ -608,7 +608,7 @@ pdf("daily_temperature.pdf")
 tm_shape(map_temp_daily) +
   tm_polygons(
     col = "temperature",
-    palette = "-RdYlBu",
+    palette = "YlOrRd",
     style = "cont",
     breaks = seq(24, 34, by = 2),
     title = "Temperature (°C)"
@@ -646,7 +646,7 @@ pdf("heat_event_af.pdf")
 tm_shape(map_af_week) +
   tm_polygons("fit", 
               title = "af", 
-              palette = "BuRd", 
+              palette = "YlOrRd", 
               legend.reverse = T,
               style = "cont", 
               legend.show = TRUE)
@@ -656,7 +656,7 @@ pdf("heat_event_diff.pdf")
 tm_shape(map_af_week) +
   tm_polygons("diff", 
               title = "% difference af", 
-              palette = "BuRd", 
+              palette = "YlOrRd", 
               legend.reverse = T,
               style = "cont", 
               legend.show = TRUE)
