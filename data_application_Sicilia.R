@@ -484,11 +484,11 @@ for (ar in 2:length(areas)) {
 # Plot blue and red areas last
 for (ar in 2:length(areas)) {
   if (areas[ar] == 84020) {
-    col <- "blue"
+    col <- "#1E88E5"
   } else if (areas[ar] == 81020) {
-    col <- "red"
+    col <- "#D81B60"
   } else if (areas[ar] == 83020){
-    col <- "darkgreen"
+    col <- "#E69F00"
   }else {
     next
   }
